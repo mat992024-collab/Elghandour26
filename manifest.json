@@ -1,0 +1,14 @@
+{
+  "name": "عسل الغندور",
+  "short_name": "عسل الغندور",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "dir": "rtl",
+  "lang": "ar",
+  "background_color": "#ffffff",
+  "theme_color": "#92400e",
+  "icons": [
+    {"src": "images/asal-aashab-gabali.jpg", "sizes": "512x512", "type": "image/jpeg", "purpose": "any"}
+  ]
+}
